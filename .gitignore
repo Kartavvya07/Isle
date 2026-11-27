@@ -15,3 +15,5 @@ publish/
 
 # Logs & local artifacts
 *.log
+
+*_wpftmp.csproj
